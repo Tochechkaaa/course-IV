@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { asset } from "../../lib/asset";
 import { useState } from "react";
 import { NAV } from "../../content";
 import { Button } from "../Button/Button";
@@ -13,7 +14,7 @@ export function Header() {
     <header className={styles.header}>
       <div className={`container ${styles.bar}`}>
         <a href="#top" className={styles.brand} aria-label="EstyDerm IV Course, на початок сторінки">
-          <Image src="/images/logo-nav.png" alt="" width={56} height={32} />
+          <Image src={asset("/images/logo-nav.png")} alt="" width={56} height={32} />
           <small>ESTYDERM</small>
         </a>
         <nav className={styles.nav} aria-label="Основна навігація">

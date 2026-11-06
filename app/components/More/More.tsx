@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "../../lib/asset";
 import { MORE } from "../../content";
 import styles from "./More.module.scss";
 
@@ -23,7 +24,7 @@ export function More() {
         </div>
         <figure>
           <div className={styles.photo}>
-            <Image src="/images/practice.jpg" alt="Наталія Чекальська та Надія Крижановська" fill sizes="(max-width: 899px) 100vw, 1296px" />
+            <Image src={asset("/images/practice.jpg")} alt="Наталія Чекальська та Надія Крижановська" fill sizes="(max-width: 899px) 100vw, 1296px" />
           </div>
           <figcaption className={styles.caption}>Практична частина курсу</figcaption>
         </figure>

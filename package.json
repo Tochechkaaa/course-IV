@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:wp": "node -e \"process.env.BASE_PATH='/iv-course';require('child_process').execSync('next build --webpack',{stdio:'inherit',env:process.env})\""
   },
   "dependencies": {
     "next": "16.2.10",

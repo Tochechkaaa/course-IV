@@ -1,11 +1,13 @@
 import Image from "next/image";
+import { asset } from "../../lib/asset";
 import { STATS, YOUTUBE_ID } from "../../content";
 import { Button } from "../Button/Button";
 import styles from "./Hero.module.scss";
 
 export function Hero() {
-  // YouTube дозволяє автозапуск лише без звуку.
-  const video = `https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?autoplay=1&mute=1&loop=1&playlist=${YOUTUBE_ID}&playsinline=1&rel=0`;
+  // YouTube дозволяє автозапуск лише без звуку. Клік по відео відкриває його на YouTube.
+  const video = `https://www.youtube-nocookie.com/embed/${YOUTUBE_ID}?autoplay=1&mute=1&loop=1&playlist=${YOUTUBE_ID}&playsinline=1&rel=0&controls=0&disablekb=1`;
+  const watchUrl = `https://youtu.be/${YOUTUBE_ID}`;
 
   return (
     <section id="top" className={styles.hero}>
@@ -18,10 +20,13 @@ export function Hero() {
           <p className={styles.lead}>Від біохімічних механізмів до персоналізованих рішень у клінічній практиці</p>
           <Button>Придбати курс</Button>
         </div>
-        <Image className={styles.logo} src="/images/logo-hero.png" alt="IV Course" width={340} height={317} priority />
+        <Image className={styles.logo} src={asset("/images/logo-hero.png")} alt="IV Course" width={340} height={317} priority />
         <div className={styles.video}>
           {YOUTUBE_ID ? (
-            <iframe src={video} title="Відео про курс IV-терапії" allow="autoplay; encrypted-media; picture-in-picture" allowFullScreen />
+            <>
+              <iframe src={video} title="Відео про курс IV-терапії" allow="autoplay; encrypted-media" tabIndex={-1} />
+              <a className={styles.videoLink} href={watchUrl} target="_blank" rel="noopener noreferrer" aria-label="Дивитися відео про курс на YouTube" />
+            </>
           ) : (
             <p className={styles.placeholder}>Тут буде відео з YouTube</p>
           )}

@@ -1,10 +1,9 @@
 // Весь контент і посилання лендінга. Місця, які треба замінити, позначені TODO.
 
-// TODO: посилання на оплату. Поки кнопки ведуть до блоку з ціною.
-export const BUY_URL = "#price";
+export const BUY_URL = "https://secure.wayforpay.com/button/be6217bbf6e2b";
 
-// TODO: ID відео з YouTube (частина після v= у посиланні). Порожній рядок показує заглушку.
-export const YOUTUBE_ID: string = "";
+// Відео в hero: програється без звуку, клік відкриває його на YouTube.
+export const YOUTUBE_ID = "d18xGrIe54Y";
 
 export const NAV = [
   { label: "Для кого", href: "#audience" },
@@ -34,7 +33,7 @@ export const MORE = [
   "Навчання у власному темпі",
 ];
 
-// TODO: описи модулів 02–06.
+// TODO: описи модулів 02–06. Поки пункти програми не розкриваються (disabled у Program.tsx).
 const MODULE_PLACEHOLDER = "Опис модуля буде додано.";
 
 export const MODULES = [

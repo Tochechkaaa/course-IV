@@ -7,7 +7,7 @@ export function Program() {
     <section id="program" className={`container ${styles.section}`}>
       <p className="eyebrow">Програма курсу</p>
       <h2 className={`h2 ${styles.heading}`}>Шість модулів</h2>
-      <Accordion items={MODULES} numbered defaultOpen={0} />
+      <Accordion items={MODULES} numbered disabled />
     </section>
   );
 }

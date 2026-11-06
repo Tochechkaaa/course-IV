@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "../../lib/asset";
 import { SPEAKERS } from "../../content";
 import styles from "./Speakers.module.scss";
 
@@ -11,7 +12,7 @@ export function Speakers() {
         {SPEAKERS.map((s) => (
           <article key={s.name}>
             <div className={styles.photo}>
-              <Image src={s.photo} alt={s.name} fill sizes="(max-width: 899px) 100vw, 634px" style={{ objectPosition: s.position }} />
+              <Image src={asset(s.photo)} alt={s.name} fill sizes="(max-width: 899px) 100vw, 634px" style={{ objectPosition: s.position }} />
             </div>
             <h3 className={`h3 ${styles.name}`}>{s.name}</h3>
             <p className={styles.role}>{s.role}</p>
