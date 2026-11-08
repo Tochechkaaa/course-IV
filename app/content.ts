@@ -1,6 +1,8 @@
 // Весь контент і посилання лендінга. Місця, які треба замінити, позначені TODO.
 
-export const BUY_URL = "https://secure.wayforpay.com/button/be6217bbf6e2b";
+// Товар WooCommerce 13432, прив'язаний до курсу LearnPress 13433: після оплати доступ відкривається сам.
+// Товар і курс опубліковано 08.11.2026.
+export const BUY_URL = "https://estyderm.com.ua/?add-to-cart=13432&quantity=1&redirect-to=checkout";
 
 // Відео в hero: програється без звуку, клік відкриває його на YouTube.
 export const YOUTUBE_ID = "d18xGrIe54Y";
