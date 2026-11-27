@@ -38,3 +38,36 @@
   white-space: nowrap;
   @include mobile { margin: 6px 0 30px; font-size: 30px; }
 }
+
+// Black Friday (26.11–30.11): стара ціна + бейдж над новою.
+.oldRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  @include mobile { margin-top: 6px; }
+}
+
+.oldPrice {
+  font-family: $font-display;
+  font-size: clamp(20px, 1.8vw, 26px);
+  line-height: 1.2;
+  opacity: 0.5;
+  white-space: nowrap;
+}
+
+.badge {
+  padding: 3px 10px;
+  border-radius: 4px;
+  background: $color-brown;
+  color: $color-bg;
+  font-family: $font-display;
+  font-size: 16px;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.price.promoPrice {
+  margin-top: 4px;
+  color: $color-brown;
+}

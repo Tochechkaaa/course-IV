@@ -1,5 +1,5 @@
-import { PRICE } from "../../content";
 import { Button } from "../Button/Button";
+import { PriceValue } from "./PriceValue";
 import styles from "./Price.module.scss";
 
 export function Price() {
@@ -14,7 +14,7 @@ export function Price() {
           </div>
           <div className={styles.buy}>
             <p className={styles.caption}>Вартість</p>
-            <p className={styles.price}>{PRICE}</p>
+            <PriceValue />
             <Button>Придбати курс</Button>
           </div>
         </div>
