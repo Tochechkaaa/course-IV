@@ -5,7 +5,6 @@ import { More } from "./components/More/More";
 import { Program } from "./components/Program/Program";
 import { Apply } from "./components/Apply/Apply";
 import { Speakers } from "./components/Speakers/Speakers";
-import { Leaders } from "./components/Leaders/Leaders";
 import { Format } from "./components/Format/Format";
 import { Price } from "./components/Price/Price";
 import { Faq } from "./components/Faq/Faq";
@@ -23,7 +22,6 @@ export default function Home() {
         <Program />
         <Apply />
         <Speakers />
-        <Leaders />
         <Format />
         <Price />
         <Faq />
